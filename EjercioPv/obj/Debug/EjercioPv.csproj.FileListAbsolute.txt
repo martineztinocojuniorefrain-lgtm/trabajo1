@@ -1,0 +1,21 @@
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\bin\Debug\EjercioPv.exe.config
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\bin\Debug\EjercioPv.exe
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\bin\Debug\EjercioPv.pdb
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\obj\Debug\EjercioPv.csproj.AssemblyReference.cache
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\obj\Debug\EjercioPv.Form1.resources
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\obj\Debug\EjercioPv.Properties.Resources.resources
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\obj\Debug\EjercioPv.csproj.GenerateResource.cache
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\obj\Debug\EjercioPv.csproj.CoreCompileInputs.cache
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\obj\Debug\EjercioPv.exe
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\obj\Debug\EjercioPv.pdb
+C:\Users\Joey\OneDrive\Escritorio\Pruebas antes del segundo semestre c#\EjercioPv\EjercioPv\obj\Debug\EjercioPv.exe.config
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\bin\Debug\EjercioPv.exe.config
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\bin\Debug\EjercioPv.exe
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\bin\Debug\EjercioPv.pdb
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\obj\Debug\EjercioPv.csproj.AssemblyReference.cache
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\obj\Debug\EjercioPv.Form1.resources
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\obj\Debug\EjercioPv.Properties.Resources.resources
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\obj\Debug\EjercioPv.csproj.GenerateResource.cache
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\obj\Debug\EjercioPv.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\obj\Debug\EjercioPv.exe
+C:\Users\lenovo\Desktop\EjercioPv\EjercioPv\obj\Debug\EjercioPv.pdb
